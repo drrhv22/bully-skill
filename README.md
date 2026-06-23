@@ -39,6 +39,15 @@ cp -r skills/bully ~/.claude/skills/bully
 
 Then invoke it by pointing it at a target — for example: *"be brutally honest about this pitch"*, *"rip this repo apart"*, or *"bully jetsonrocket.org --max"*.
 
+## Use with any LLM (model-agnostic)
+
+The skill is fundamentally a structured prompt — only the auto-triggering is Claude-specific. [`skills/bully/prompt.md`](./skills/bully/prompt.md) carries the full methodology with no Claude Code wrapper, so it works in **any** model:
+
+- **Chat (ChatGPT, Gemini, Claude.ai, a local model):** paste `prompt.md` as a system/custom instruction, then give it your target.
+- **API:** pass `prompt.md` as the `system` parameter, with your target as the user message.
+
+`SKILL.md` and `prompt.md` are the same methodology in two wrappers — `SKILL.md` auto-loads in Claude Code; `prompt.md` runs anywhere by copy-paste.
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
