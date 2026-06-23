@@ -1,0 +1,11 @@
+{
+  "name": "bully-skill",
+  "owner": { "name": "drrhv22" },
+  "plugins": [
+    {
+      "name": "bully",
+      "source": "./",
+      "description": "Cold, clinical, data-anchored teardown skill."
+    }
+  ]
+}

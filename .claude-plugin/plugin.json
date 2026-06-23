@@ -1,0 +1,7 @@
+{
+  "name": "bully",
+  "version": "0.1.0",
+  "description": "Cold, clinical, data-anchored teardown skill: point it at an idea, pitch, repo, site, or creative project and it exposes the real weaknesses with the tone of a deeply unimpressed, highly competent auditor. No jokes, no name-calling, no profanity — the cruelty is in the accuracy.",
+  "license": "MIT",
+  "keywords": ["critique", "review", "adversarial", "feedback", "reality-check", "claude-skill"]
+}
